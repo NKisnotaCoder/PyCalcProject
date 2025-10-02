@@ -1,3 +1,4 @@
+print("WELCOME TO PyCalc")
 a = int(input("Enter a number: "))
 b = int(input("Enter another number: "))
 op = input("Choose an operation (add, sub, mul, div, exp, all): ").strip().lower()
